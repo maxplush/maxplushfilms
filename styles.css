@@ -382,6 +382,15 @@ video.preview {
 .lightbox.single .lb-prev,
 .lightbox.single .lb-next { display: none; }
 
+/* Interviews: three 4:3 video tiles in a row, names underneath */
+
+.interviews { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px var(--gap); }
+.interview .clip { display: block; aspect-ratio: 4 / 3; }
+.interview-name { margin-top: 12px; font-size: 15px; }
+.interview-name a,
+.interview-name span { color: var(--muted); margin-left: 6px; }
+.interview-name a:hover { color: var(--fg); }
+
 /* Flyers: a uniform 4:5 grid so the columns line up */
 
 .flyers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
@@ -405,6 +414,7 @@ video.preview {
   .clips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .clips.landscape { grid-template-columns: 1fr; }
   .flyers { grid-template-columns: 1fr; }
+  .interviews { grid-template-columns: 1fr; }
   .pair { grid-template-columns: 1fr; }
   .pair > .set-block { display: block; }
   .pair > .set-block + .set-block { margin-top: 56px; }
