@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scriptwriting — Max Plush</title>
+<meta name="description" content="YouTube spec scripts by Max Plush.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+
+<header class="site-header">
+<a class="logo" href="index.html">Max Plush</a>
+<nav class="site-nav">
+<a href="social.html">Social Content</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<button class="theme-toggle" type="button">Dark</button>
+</nav>
+</header>
+
+<main class="wrap">
+<div class="intro">
+<a class="label" href="about.html">← About</a>
+<h1>Scriptwriting</h1>
+</div>
+
+<!--
+  To add a script: render its pages with
+    pdftoppm -r 150 -gray -png scripts/name.pdf scripts/name/p
+  then copy an <article> below. data-count is the number of pages. Each
+  chapter button's data-page is the page its scene starts on, and --w is the
+  scene's runtime in seconds (it sets the segment's width).
+-->
+
+<article class="script">
+<div class="script-info">
+<span class="label">Motivation · 7 min</span>
+<h2>Jump First</h2>
+<p class="script-hook">“You already know what you want to do. You’ve known for a while.”</p>
+<p>A high-energy, talk-to-camera video in three moves: reflect on what’s really stopping you, take two minutes to calm the fear, then act on it today. The viewer is the hero, not the host.</p>
+<dl class="script-meta">
+<dt>Working title</dt><dd>Everything Is Scary Until You Do It</dd>
+<dt>Format</dt><dd>Talk to camera, handheld, jump cuts</dd>
+<dt>Goal</dt><dd>The viewer puts a real date in their calendar before the video ends</dd>
+</dl>
+<a class="script-pdf" href="scripts/jump-first.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
+</div>
+
+<div class="reader" data-reader data-src="scripts/jump-first/p-{n}.png" data-count="6" data-end="Hook and closer options" data-title="Jump First" tabindex="0" aria-roledescription="script reader" aria-label="Jump First script">
+<div class="reader-stage">
+<img class="reader-page" src="scripts/jump-first/p-1.png" alt="Jump First script, page 1 of 6" width="1275" height="1650">
+<button class="reader-hit prev" type="button" aria-label="Previous page"></button>
+<button class="reader-hit next" type="button" aria-label="Next page"></button>
+</div>
+<div class="chapters">
+<button type="button" data-page="2" style="--w:30" aria-label="Scene 1, Cold open, 0:00" data-time="0:00">Cold open</button>
+<button type="button" data-page="3" style="--w:75" aria-label="Scene 2, Fear of judgment, 0:30" data-time="0:30">Fear of judgment</button>
+<button type="button" data-page="3" style="--w:75" aria-label="Scene 3, Fear of failure, 1:45" data-time="1:45">Fear of failure</button>
+<button type="button" data-page="4" style="--w:75" aria-label="Scene 4, The 2-minute reset, 3:00" data-time="3:00">The 2-minute reset</button>
+<button type="button" data-page="4" style="--w:120" aria-label="Scene 5, Jump first, 4:15" data-time="4:15">Jump first</button>
+<button type="button" data-page="5" style="--w:45" aria-label="Scene 6, Close and CTA, 6:15" data-time="6:15">Close + CTA</button>
+</div>
+<div class="reader-bar">
+<button class="reader-step prev" type="button" aria-label="Previous page">←</button>
+<span class="reader-now" aria-live="polite"></span>
+<span class="reader-count"></span>
+<button class="reader-step next" type="button" aria-label="Next page">→</button>
+</div>
+</div>
+</article>
+
+<article class="script">
+<div class="script-info">
+<span class="label">Brand tutorial · 8–10 min</span>
+<h2>Submagic: Captions That Keep People Watching</h2>
+<p class="script-hook">“Same clip. Same wave. The only thing I changed was the captions.”</p>
+<p>A spec script for Submagic’s channel. It names the four caption mistakes that make people scroll, then fixes all four on one raw surf clip shot in Costa Rica, start to finish on screen.</p>
+<dl class="script-meta">
+<dt>Working title</dt><dd>How to Add Captions That Actually Keep People Watching</dd>
+<dt>Format</dt><dd>Tutorial: talking head, screen recording, surf B-roll</dd>
+<dt>Goal</dt><dd>Take a clip from “scroll past” to “watch to the end” in under 5 minutes of editing</dd>
+</dl>
+<a class="script-pdf" href="scripts/submagic.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
+</div>
+
+<div class="reader" data-reader data-src="scripts/submagic/p-{n}.png" data-count="5" data-title="Submagic" tabindex="0" aria-roledescription="script reader" aria-label="Submagic script">
+<div class="reader-stage">
+<img class="reader-page" src="scripts/submagic/p-1.png" alt="Submagic script, page 1 of 5" width="1275" height="1650">
+<button class="reader-hit prev" type="button" aria-label="Previous page"></button>
+<button class="reader-hit next" type="button" aria-label="Next page"></button>
+</div>
+<div class="chapters">
+<button type="button" data-page="2" style="--w:45" aria-label="Scene 1, Kick and intro, 0:00" data-time="0:00">Kick / Intro</button>
+<button type="button" data-page="3" style="--w:75" aria-label="Scene 2, Late captions, 0:45" data-time="0:45">Late captions</button>
+<button type="button" data-page="3" style="--w:75" aria-label="Scene 3, Walls of text, 2:00" data-time="2:00">Walls of text</button>
+<button type="button" data-page="4" style="--w:75" aria-label="Scene 4, No emphasis, 3:15" data-time="3:15">No emphasis</button>
+<button type="button" data-page="4" style="--w:60" aria-label="Scene 5, Dead frames, 4:30" data-time="4:30">Dead frames</button>
+<button type="button" data-page="4" style="--w:210" aria-label="Scene 6, The fix, 5:30" data-time="5:30">The fix</button>
+</div>
+<div class="reader-bar">
+<button class="reader-step prev" type="button" aria-label="Previous page">←</button>
+<span class="reader-now" aria-live="polite"></span>
+<span class="reader-count"></span>
+<button class="reader-step next" type="button" aria-label="Next page">→</button>
+</div>
+</div>
+</article>
+</main>
+
+<footer class="site-footer">
+<a href="mailto:maxabeplush@gmail.com">maxabeplush@gmail.com</a>
+<a href="https://www.instagram.com/maxplushfilms/">Instagram</a>
+<span class="copy">© 2026 Max Plush</span>
+</footer>
+
+<script src="reader.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>

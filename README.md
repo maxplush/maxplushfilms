@@ -11,6 +11,7 @@ Plain static site, no build step. Hosted on Cloudflare Pages from this repo (bui
 - `interviews.html`, `ad-work.html`, `personal.html` — video grids
 - `thirty-days.html` — the 30-day video challenge calendar, linked from Personal
 - `about.html` — bio and profile photo
+- `scriptwriting.html` — YouTube spec scripts, linked from About. Each script's PDF is in `scripts/`, with its pages rendered to PNGs in `scripts/<name>/` for the click-through reader (`reader.js`). The page has a comment on adding another script.
 - `contact.html` — "Let’s Create", email, LinkedIn and Instagram
 
 Shared styles are in `styles.css`. `lightbox.js` plays any `<a data-lightbox data-video="...">` full screen, `preview.js` plays a muted preview on hover, and `theme.js` runs the light/dark toggle (colors are the variables at the top of `styles.css`).
