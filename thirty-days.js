@@ -27,6 +27,10 @@ const DAYS = [
   { day: 18, video: 'https://media.maxplushfilms.com/videos/30/day-18.mp4', poster: 'videos/30/day-18.jpg' },
   { day: 19, video: 'https://media.maxplushfilms.com/videos/30/day-19.mp4', poster: 'videos/30/day-19.jpg' },
   { day: 20, video: 'https://media.maxplushfilms.com/videos/30/day-20.mp4', poster: 'videos/30/day-20.jpg' },
+  { day: 21, video: 'https://media.maxplushfilms.com/videos/30/day-21.mp4', poster: 'videos/30/day-21.jpg' },
+  { day: 22, video: 'https://media.maxplushfilms.com/videos/30/day-22.mp4', poster: 'videos/30/day-22.jpg' },
+  { day: 23, video: 'https://media.maxplushfilms.com/videos/30/day-23.mp4', poster: 'videos/30/day-23.jpg' },
+  { day: 24, video: 'https://media.maxplushfilms.com/videos/30/day-24.mp4', poster: 'videos/30/day-24.jpg' },
 ];
 
 (() => {
